@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Personal Contact Profile</title>
+    <!-- Tailwind CSS for rapid, modern styling -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Font Awesome for Icons -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <style>
+        /* Custom Animations */
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        .animate-fade-in {
+            animation: fadeIn 0.8s ease-out forwards;
+        }
+        .delay-100 { animation-delay: 0.1s; }
+        .delay-200 { animation-delay: 0.2s; }
+        .delay-300 { animation-delay: 0.3s; }
+    </style>
+</head>
+<body class="bg-gray-100 min-h-screen flex items-center justify-center p-4 font-sans text-gray-800">
+
+    <!-- Main Card Container -->
+    <div class="bg-white rounded-3xl shadow-2xl w-full max-w-4xl overflow-hidden flex flex-col md:flex-row animate-fade-in">
+        
+        <!-- Left Side: Image & Brief Identity -->
+        <div class="md:w-2/5 bg-gradient-to-br from-indigo-600 to-blue-500 text-white flex flex-col items-center justify-center p-10 text-center relative">
+            <!-- Decorative circle behind image -->
+            <div class="absolute top-0 left-0 w-full h-full opacity-10 pointer-events-none">
+                <svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+                    <path fill="#FFFFFF" d="M44.7,-76.4C58.9,-69.2,71.8,-59.1,79.6,-46.9C87.4,-34.7,90.1,-20.4,85.8,-8.3C81.5,3.8,70.2,13.7,60.7,24.8C51.2,35.9,43.5,48.1,33.3,55.9C23.1,63.7,10.4,67.1,-1.8,70.2C-14,73.3,-27.9,76.1,-40.4,70.5C-52.9,64.9,-64,50.9,-71.4,36.4C-78.8,21.9,-82.4,6.9,-79.3,-6.5C-76.2,-19.9,-66.4,-31.7,-55.3,-40.6C-44.2,-49.5,-31.8,-55.5,-19.4,-65.4C-7,-75.3,5.4,-89.1,17.9,-90.4C30.4,-91.7,43,-80.5,44.7,-76.4Z" transform="translate(100 100)" />
+                </svg>
+            </div>
+
+            <!-- Profile Image -->
+            <div class="relative w-100 h-100 mb-6 group">
+                <div class="absolute inset-0 bg-white opacity-20 rounded-full blur-md group-hover:opacity-30 transition duration-500"></div>
+                <img src="image.png" 
+                     alt="Profile of Sarah Jenkins" 
+                     class="w-full h-full object-cover rounded-full border-4 border-white shadow-lg relative z-10">
+            </div>
+
+            <h1 class="text-3xl font-bold mb-2 tracking-wide">AbdElrahman Awni</h1>
+            <p class="text-indigo-100 font-medium text-lg uppercase tracking-wider text-sm mb-6">Agent Export Herbs , Spices , Grains</p>
+            
+            <div class="flex space-x-4 mt-auto">
+                <a href="https://www.facebook.com/share/17krDtfSE2/" class="w-10 h-10 rounded-full bg-white/20 hover:bg-white/40 flex items-center justify-center transition duration-300 text-white">
+                    <i class="fab fa-facebook-f"></i>
+                </a>
+                <a href="https://www.linkedin.com/in/abdelrahman-awni-590962342" class="w-10 h-10 rounded-full bg-white/20 hover:bg-white/40 flex items-center justify-center transition duration-300 text-white">
+                    <i class="fab fa-linkedin-in"></i>
+                </a>
+                <a href="https://abdelraman.vercel.app/" class="w-10 h-10 rounded-full bg-white/20 hover:bg-white/40 flex items-center justify-center transition duration-300 text-white">
+                    <i class="fas fa-globe"></i>
+                </a>
+                <a href="https://wa.me/201004005755" class="w-10 h-10 rounded-full bg-white/20 hover:bg-white/40 flex items-center justify-center transition duration-300 text-white">
+                    <i class="fab fa-whatsapp"></i>
+                </a>
+                <a href="https://drive.google.com/file/d/1s7Y5Fm1cNZSgJXS6m47AOUlaVBozRCgA/view?usp=sharing" class="w-10 h-10 rounded-full bg-white/20 hover:bg-white/40 flex items-center justify-center transition duration-300 text-white">
+                    <i class="fas fa-file-alt"></i>
+                </a>
+            </div>
+        </div>
+
+        <!-- Right Side: Contact Information & Details -->
+        <div class="md:w-3/5 p-10 bg-white">
+            <div class="mb-8 delay-100 animate-fade-in opacity-0" style="animation-fill-mode: forwards;">
+                <h2 class="text-2xl font-bold text-gray-800 mb-6 border-b-2 border-indigo-100 pb-2">About Me</h2>
+                <p class="text-gray-600 leading-relaxed">
+                    Expert export agent representing top-tier suppliers of herbs, grains, and spices. Connecting quality producers with international buyers through trusted partnerships and seamless logistics.               
+                 </p>
+            </div>
+
+            <div class="delay-200 animate-fade-in opacity-0" style="animation-fill-mode: forwards;">
+                <h2 class="text-2xl font-bold text-gray-800 mb-6 border-b-2 border-indigo-100 pb-2">Contact Info</h2>
+                
+                <div class="grid grid-cols-1 gap-6">
+                    <!-- Email -->
+                    <div class="flex items-start">
+                        <div class="w-12 h-12 rounded-lg bg-indigo-50 text-indigo-600 flex items-center justify-center text-xl shrink-0 mr-4">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <div>
+                            <p class="text-sm text-gray-500 font-semibold uppercase">Email</p>
+                            <a href="mailto:abwdhyda963@gmail.com" class="text-lg text-gray-800 hover:text-indigo-600 transition font-medium break-all">
+                                abwdhyda963@gmail.com
+                            </a>
+                        </div>
+                    </div>
+                    <!-- Phone -->
+                    <div class="flex items-start">
+                        <div class="w-12 h-12 rounded-lg bg-indigo-50 text-indigo-600 flex items-center justify-center text-xl shrink-0 mr-4">
+                            <i class="fas fa-phone-alt"></i>
+                        </div>
+                        <div>
+                            <p class="text-sm text-gray-500 font-semibold uppercase">Phone</p>
+                            <a href="tel:+201004005755" class="text-lg text-gray-800 hover:text-indigo-600 transition font-medium">
+                                +201004005755
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Location -->
+                    <div class="flex items-start">
+                        <div class="w-12 h-12 rounded-lg bg-indigo-50 text-indigo-600 flex items-center justify-center text-xl shrink-0 mr-4">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <div>
+                            <p class="text-sm text-gray-500 font-semibold uppercase">Location</p>
+                            <p class="text-lg text-gray-800 font-medium">
+                                Fayoum, Egypt
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="mt-10 delay-300 animate-fade-in opacity-0" style="animation-fill-mode: forwards;">
+                <a href="https://wa.me/201004005755" class="w-full bg-indigo-600 hover:bg-indigo-700 text-white font-bold py-3 px-6 rounded-lg shadow-md transition duration-300 transform hover:-translate-y-1 flex items-center justify-center">
+                    <i class="fas fa-paper-plane mr-2"></i> Send a Message
+                </a>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>
